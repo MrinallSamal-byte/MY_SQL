@@ -1,3 +1,4 @@
 # Dev Log
 
 - 2026-03-07: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
+- 2026-03-18: Noted that the examples could use one more short walkthrough.
