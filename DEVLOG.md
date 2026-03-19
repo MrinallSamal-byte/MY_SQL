@@ -14,3 +14,4 @@
 - 2026-06-01: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-06-08: Noted a small improvement for the error messages and moved on.
 - 2026-12-31: reconciled the dev log with what actually shipped.
+- 2026-03-19: Checked the wording of a few headings; noted one to shorten.
