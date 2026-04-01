@@ -4,3 +4,4 @@
 - 2026-03-18: Noted that the examples could use one more short walkthrough.
 - 2026-03-20: Short refamiliarisation pass after some time away from this project.
 - 2026-03-25: Short tidy-up of my personal notes for this repo.
+- 2026-04-01: Took a moment to plan the next small improvement instead of rushing in.
