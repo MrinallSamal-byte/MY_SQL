@@ -15,3 +15,4 @@
 - 2026-06-08: Noted a small improvement for the error messages and moved on.
 - 2026-12-31: reconciled the dev log with what actually shipped.
 - 2026-03-19: Checked the wording of a few headings; noted one to shorten.
+- 2026-04-12: Flagged a duplicate sentence in the docs for a future tidy-up.
