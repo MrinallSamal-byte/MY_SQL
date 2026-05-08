@@ -6,3 +6,4 @@
 - 2026-03-25: Short tidy-up of my personal notes for this repo.
 - 2026-04-01: Took a moment to plan the next small improvement instead of rushing in.
 - 2026-04-06: Left a reminder to expand the examples section when there is a quiet moment.
+- 2026-05-08: Looked through the recent changes once more before moving on.
