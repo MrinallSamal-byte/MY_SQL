@@ -8,3 +8,4 @@
 - 2026-04-06: Left a reminder to expand the examples section when there is a quiet moment.
 - 2026-05-08: Looked through the recent changes once more before moving on.
 - 2026-05-18: Added a reminder to look at naming consistency in a future pass.
+- 2026-05-20: Read up on a small issue I hit earlier and noted the likely fix path.
