@@ -9,3 +9,4 @@
 - 2026-05-08: Looked through the recent changes once more before moving on.
 - 2026-05-18: Added a reminder to look at naming consistency in a future pass.
 - 2026-05-20: Read up on a small issue I hit earlier and noted the likely fix path.
+- 2026-05-22: Re-read the README to refresh context; the setup flow still makes sense.
