@@ -11,3 +11,4 @@
 - 2026-05-20: Read up on a small issue I hit earlier and noted the likely fix path.
 - 2026-05-22: Re-read the README to refresh context; the setup flow still makes sense.
 - 2026-05-25: Checked the build steps locally; everything behaved as expected.
+- 2026-06-01: Reviewed my todo list for this project and trimmed it down to the essentials.
