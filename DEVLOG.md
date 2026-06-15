@@ -18,3 +18,4 @@
 - 2026-04-12: Flagged a duplicate sentence in the docs for a future tidy-up.
 - 2026-05-03: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-05-30: Wrote down a short summary of what changed recently for quick reference.
+- 2026-06-15: Small catch-up session: read the latest notes and added one thought.
