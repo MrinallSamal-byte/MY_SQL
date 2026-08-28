@@ -21,3 +21,4 @@
 - 2026-06-15: Small catch-up session: read the latest notes and added one thought.
 - 2026-07-01: Wrote down one open question about configuration defaults.
 - 2026-08-03: Summarised what is in this repo for my own future reference.
+- 2026-08-28: Spent a few minutes thinking about how to make the docs easier to skim.
