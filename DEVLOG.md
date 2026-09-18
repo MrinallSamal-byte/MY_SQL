@@ -22,3 +22,4 @@
 - 2026-07-01: Wrote down one open question about configuration defaults.
 - 2026-08-03: Summarised what is in this repo for my own future reference.
 - 2026-08-28: Spent a few minutes thinking about how to make the docs easier to skim.
+- 2026-09-18: Skimmed the project layout after a short break and listed the next small tasks.
