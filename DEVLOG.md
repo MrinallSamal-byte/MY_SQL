@@ -13,3 +13,4 @@
 - 2026-05-25: Checked the build steps locally; everything behaved as expected.
 - 2026-06-01: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-06-08: Noted a small improvement for the error messages and moved on.
+- 2026-12-31: reconciled the dev log with what actually shipped.
